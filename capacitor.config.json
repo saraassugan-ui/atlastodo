@@ -1,0 +1,23 @@
+{
+  "appId": "com.saravana.atlastodo",
+  "appName": "Atlas Todo",
+  "webDir": "www",
+  "version": "1.0.0",
+
+  "ios": {
+    "limitsNavigationsToAppBoundDomains": true
+  },
+  "android": {
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 3000,
+      "autoHide": true,
+      "fadeOutDuration": 1000,
+      "androidSpin": true,
+      "iosSpinnerStyle": "small",
+      "spinColor": "#999999"
+    }
+  }
+}

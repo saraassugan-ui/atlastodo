@@ -1,0 +1,42 @@
+{
+  "name": "atlas-todo",
+  "version": "1.0.0",
+  "description": "Premium Task Space Mobile App",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --outDir www",
+    "preview": "vite preview",
+    "build:web": "npm run build",
+    "build:android": "npm run build && npx cap sync android && echo 'Android project ready in ./android/ - Build with Android Studio'",
+    "build:android:debug": "npm run build && npx cap sync android",
+    "build:android:release": "echo 'Build release APK in Android Studio: Build > Generate Signed Bundle / APK'",
+    "build:ios": "npm run build && npx cap sync ios && echo 'iOS project ready in ./ios/ - Build with Xcode on macOS'",
+    "build:ios:release": "echo 'Build release IPA in Xcode: Product > Archive'",
+    "sync:android": "npx cap sync android",
+    "sync:ios": "npx cap sync ios",
+    "sync": "npx cap sync",
+    "copy": "npx cap copy",
+    "open:android": "npx cap open android",
+    "open:ios": "npx cap open ios",
+    "serve": "npx cap serve",
+    "android": "npx cap open android",
+    "ios": "npx cap open ios",
+    "production": "npm run build && npm run sync"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/local-notifications": "^6.1.3",
+    "@capacitor/splash-screen": "^8.0.1",
+    "firebase": "^12.15.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^8.4.1",
+    "@capacitor/ios": "^6.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "vite": "^8.1.1"
+  }
+}

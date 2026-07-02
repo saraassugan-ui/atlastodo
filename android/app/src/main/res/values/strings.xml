@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Atlas Todo</string>
+    <string name="title_activity_main">Atlas Todo</string>
+    <string name="package_name">com.saravana.atlastodo</string>
+    <string name="custom_url_scheme">com.saravana.atlastodo</string>
+</resources>
